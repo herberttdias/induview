@@ -20,7 +20,7 @@
   body{margin:0;background:var(--fundo);color:var(--texto);
        font:16px/1.6 "Segoe UI",Roboto,system-ui,-apple-system,sans-serif}
   a{color:var(--destaque);text-decoration:none}
-  img{max-width:100%;display:block}
+  img{max-width:100%;height:auto;display:block}
   .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
 
   /* topo */
@@ -54,7 +54,7 @@
          box-shadow:0 30px 80px -20px rgba(56,189,248,.25);overflow:hidden}
 
   /* seções */
-  section{padding:70px 0;border-top:1px solid var(--borda)}
+  section{scroll-margin-top:62px;padding:70px 0;border-top:1px solid var(--borda)}
   section.alt{background:var(--fundo2)}
   h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 10px;letter-spacing:-.3px}
   .lead{color:var(--texto2);max-width:720px;margin:0 0 36px;font-size:17px}
@@ -118,7 +118,7 @@
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#"><img src="img/marca.png" alt="">Indu<b>View</b></a>
+    <a class="logo" href="#"><img src="img/marca.png" alt=""><span>Indu<b>View</b></span></a>
     <nav>
       <a href="#windows">Windows</a>
       <a href="#android">Android</a>
@@ -169,9 +169,9 @@
     <p class="lead">Instale, informe o IP do CLP e os endereços das variáveis
       (DB, M, I, Q) e pronto: compatível com S7-300, S7-400, S7-1200 e S7-1500.</p>
     <div class="galeria">
-      <figure><img src="img/pc_claro.png" alt="Tela principal no tema claro" loading="lazy"><figcaption>Tema claro ou escuro, como a sala de controle preferir.</figcaption></figure>
-      <figure><img src="img/pc_historico.png" alt="Consulta ao histórico com gráficos" loading="lazy"><figcaption>Histórico: escolha o período e as variáveis.</figcaption></figure>
-      <figure><img src="img/pc_alarmes.png" alt="Histórico de alarmes" loading="lazy"><figcaption>Alarmes com início, fim e valor atingido.</figcaption></figure>
+      <figure><img src="img/pc_claro.png" width="1280" height="780" alt="Tela principal no tema claro" loading="lazy"><figcaption>Tema claro ou escuro, como a sala de controle preferir.</figcaption></figure>
+      <figure><img src="img/pc_historico.png" width="980" height="560" alt="Consulta ao histórico com gráficos" loading="lazy"><figcaption>Histórico: escolha o período e as variáveis.</figcaption></figure>
+      <figure><img src="img/pc_alarmes.png" width="880" height="500" alt="Histórico de alarmes" loading="lazy"><figcaption>Alarmes com início, fim e valor atingido.</figcaption></figure>
       <figure style="display:flex;flex-direction:column;justify-content:center;align-items:center;background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:20px">
         <img src="img/pc_mini.png" alt="Mini widget flutuante" loading="lazy" style="width:260px;border:0">
         <figcaption style="text-align:center">Mini widget: as variáveis principais sempre à vista, por cima de outros programas.</figcaption>
@@ -182,7 +182,7 @@
 
 <section>
   <div class="wrap dupla">
-    <div class="moldura"><img src="img/pc_relatorio.jpg" alt="Página 1 do relatório diário em PDF" loading="lazy"></div>
+    <div class="moldura"><img src="img/pc_relatorio.jpg" width="900" height="1272" alt="Página 1 do relatório diário em PDF" loading="lazy"></div>
     <div>
       <h2>Relatório de 24 h com a sua marca</h2>
       <p class="lead" style="margin-bottom:20px">Um clique gera o PDF do dia: indicadores,
@@ -204,10 +204,10 @@
     <p class="lead">Acompanhe as variáveis da máquina pelo celular, na rede da
       fábrica. Também somente leitura. Vem com tutorial animado na primeira vez.</p>
     <div class="celulares">
-      <img src="img/app_maquinas.png" alt="Lista de máquinas no app" loading="lazy">
-      <img src="img/app_variavel.png" alt="Primeira variável cadastrada" loading="lazy">
-      <img src="img/app_leitura.png" alt="Leitura ao vivo de várias variáveis" loading="lazy">
-      <img src="img/app_menu.png" alt="Menu de edição da variável" loading="lazy">
+      <img src="img/app_maquinas.png" width="544" height="817" alt="Lista de máquinas no app" loading="lazy">
+      <img src="img/app_variavel.png" width="544" height="817" alt="Primeira variável cadastrada" loading="lazy">
+      <img src="img/app_leitura.png" width="544" height="817" alt="Leitura ao vivo de várias variáveis" loading="lazy">
+      <img src="img/app_menu.png" width="544" height="817" alt="Menu de edição da variável" loading="lazy">
     </div>
     <div class="acoes" style="justify-content:flex-start">
       <a class="btn btn-s" href="#contato">📱 Quero testar o app <small>acesso antecipado</small></a>
