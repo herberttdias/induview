@@ -77,6 +77,11 @@
   figcaption{color:var(--texto2);font-size:14px;margin-top:8px}
   @media(max-width:700px){.galeria{grid-template-columns:1fr}}
 
+  video.print{width:100%;height:auto;display:block;background:#0b0e14}
+  .video-app{width:100%;height:auto;border-radius:18px;border:1px solid var(--borda);background:#0F1117}
+  .paginas{display:grid;grid-template-columns:2fr 1fr;gap:12px;align-items:start}
+  .paginas .pag1{grid-row:1 / span 2}
+  .paginas a{display:block;transition:.15s} .paginas a:hover{transform:translateY(-3px);box-shadow:0 12px 30px -10px rgba(56,189,248,.4)}
   .celulares{display:grid;gap:18px;grid-template-columns:repeat(4,1fr);margin-bottom:34px}
   .celulares img{border-radius:26px}
   @media(max-width:820px){.celulares{grid-template-columns:repeat(2,1fr)}}
@@ -141,8 +146,10 @@
       <a class="btn btn-s" href="#android">📱 App Android</a>
       <a class="btn btn-s" href="#precos">Ver preços</a>
     </div>
-    <img class="print" src="img/pc_principal.png" width="1280" height="780"
-         alt="Tela principal do InduView com gráficos ao vivo de temperatura, vazão, pressão e estado da bomba">
+    <video class="print" src="img/demo_pc.mp4" poster="img/demo_pc.jpg" width="1280" height="752"
+           autoplay muted loop playsinline preload="metadata"
+           aria-label="InduView em funcionamento: gráficos ao vivo e um alarme de temperatura aparecendo"></video>
+    <p class="nota">Demonstração com CLP simulado: a temperatura passa do limite e o alarme aparece.</p>
   </div>
 </div>
 
@@ -182,7 +189,11 @@
 
 <section>
   <div class="wrap dupla">
-    <div class="moldura"><img src="img/pc_relatorio.jpg" width="900" height="1272" alt="Página 1 do relatório diário em PDF" loading="lazy"></div>
+    <div class="paginas">
+      <a href="relatorio-exemplo.pdf" class="moldura pag1"><img src="img/pc_relatorio.jpg" width="900" height="1272" alt="Página 1: indicadores e resumo de cada variável" loading="lazy"></a>
+      <a href="relatorio-exemplo.pdf" class="moldura"><img src="img/pdf_p2.jpg" width="910" height="1287" alt="Página 2: gráfico de tendência de cada variável" loading="lazy"></a>
+      <a href="relatorio-exemplo.pdf" class="moldura"><img src="img/pdf_p4.jpg" width="910" height="1287" alt="Página 4: médias por hora e eventos de alarme" loading="lazy"></a>
+    </div>
     <div>
       <h2>Relatório de 24 h com a sua marca</h2>
       <p class="lead" style="margin-bottom:20px">Um clique gera o PDF do dia: indicadores,
@@ -191,9 +202,11 @@
       <ul class="check">
         <li>Mínimo, máximo e média, com a hora em que ocorreram</li>
         <li>Tempo total em alarme por variável</li>
+        <li>Gráfico de cada variável ao longo do dia, com as faixas de alarme</li>
+        <li>Médias hora a hora e lista de eventos de alarme</li>
         <li>Vários dias de uma vez (ex.: a semana inteira)</li>
       </ul>
-      <a class="btn btn-s" href="relatorio-exemplo.pdf">📄 Ver relatório de exemplo (PDF)</a>
+      <a class="btn btn-s" href="relatorio-exemplo.pdf">📄 Abrir o relatório de exemplo completo (PDF, 4 páginas)</a>
     </div>
   </div>
 </section>
@@ -203,11 +216,23 @@
     <h2>InduView no celular (Android)</h2>
     <p class="lead">Acompanhe as variáveis da máquina pelo celular, na rede da
       fábrica. Também somente leitura. Vem com tutorial animado na primeira vez.</p>
-    <div class="celulares">
-      <img src="img/app_maquinas.png" width="544" height="817" alt="Lista de máquinas no app" loading="lazy">
-      <img src="img/app_variavel.png" width="544" height="817" alt="Primeira variável cadastrada" loading="lazy">
-      <img src="img/app_leitura.png" width="544" height="817" alt="Leitura ao vivo de várias variáveis" loading="lazy">
-      <img src="img/app_menu.png" width="544" height="817" alt="Menu de edição da variável" loading="lazy">
+    <div class="dupla" style="grid-template-columns:minmax(0,420px) 1fr;margin-bottom:34px">
+      <video class="video-app" src="img/demo_app.mp4" poster="img/demo_app.jpg" width="540" height="714"
+             autoplay muted loop playsinline preload="metadata"
+             aria-label="Demonstração do app: cadastrar a máquina, adicionar variáveis e acompanhar ao vivo"></video>
+      <div>
+        <ul class="check">
+          <li>Cadastre a máquina com IP, rack e slot</li>
+          <li>Digite o endereço como está no esquema elétrico (DB, M, I, Q); o tipo é escolhido sozinho</li>
+          <li>Valores atualizando sozinhos, com a faixa de conexão no topo</li>
+          <li>Listas prontas para importar e compartilhar com a equipe</li>
+          <li>Grátis com 1 máquina e 4 variáveis</li>
+        </ul>
+        <div class="celulares" style="grid-template-columns:repeat(2,1fr);margin:0">
+          <img src="img/app_leitura.png" width="544" height="817" alt="Leitura ao vivo de várias variáveis" loading="lazy">
+          <img src="img/app_maquinas.png" width="544" height="817" alt="Lista de máquinas no app" loading="lazy">
+        </div>
+      </div>
     </div>
     <div class="acoes" style="justify-content:flex-start">
       <a class="btn btn-s" href="#contato">📱 Quero testar o app <small>acesso antecipado</small></a>
