@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>InduView: monitoramento de CLPs Siemens S7 no Windows e no celular</title>
-<meta name="description" content="Veja as variáveis das suas máquinas em tempo real, com gráficos, alarmes, histórico e relatório PDF de 24 h. Para CLPs Siemens S7, do Windows 7 ao 11 e no Android. Somente leitura.">
+<meta name="description" content="Veja as variáveis das suas máquinas em tempo real, com gráficos, alarmes, histórico e relatório PDF de 24 h. Na manutenção, leia sensores, entradas e saídas do CLP sem o software da Siemens. Para CLPs Siemens S7, do Windows 7 ao 11 e no Android. Somente leitura.">
 <link rel="icon" href="img/marca.png">
 <meta property="og:title" content="InduView: monitoramento de CLPs Siemens S7">
-<meta property="og:description" content="Tempo real, alarmes, histórico e relatórios. Windows e Android. Somente leitura.">
+<meta property="og:description" content="Tempo real, alarmes, histórico, relatórios e diagnóstico de falhas. Windows e Android. Somente leitura.">
 <meta property="og:image" content="https://herberttdias.github.io/induview/img/pc_principal.png">
 <style>
   :root{
@@ -137,6 +137,7 @@
   <div class="wrap">
     <a class="logo" href="#"><img src="img/marca.png" alt=""><span>Indu<b>View</b></span></a>
     <nav>
+      <a href="#manutencao">Manutenção</a>
       <a href="#windows">Windows</a>
       <a href="#android">Android</a>
       <a href="#precos">Preços</a>
@@ -152,7 +153,8 @@
     <h1>Suas máquinas <em>em tempo real</em>,<br>sem SCADA caro e sem complicação</h1>
     <p class="sub">O InduView lê os CLPs Siemens S7 e mostra temperatura, pressão,
       rotação e estados em gráficos ao vivo, com alarmes, histórico e relatório
-      PDF de 24 h. No computador da fábrica e no celular.</p>
+      PDF de 24 h. Na manutenção, mostra na hora se o sensor atuou e se a saída
+      foi ligada. No computador da fábrica e no celular.</p>
     <div class="acoes">
       <a class="btn btn-p" href="https://github.com/herberttdias/induview/releases/latest/download/InduView-Setup.exe">⬇ Baixar para Windows <small>14 dias de Pro grátis</small></a>
       <a class="btn btn-s" href="#android">📱 App Android</a>
@@ -182,7 +184,25 @@
   </div>
 </section>
 
-<section class="alt" id="windows">
+<section class="alt" id="manutencao">
+  <div class="wrap">
+    <h2>Também é ferramenta de manutenção</h2>
+    <p class="lead">Não é só relatório. Veja na hora se um sensor está atuando,
+      se a entrada chega ao CLP ou se a saída foi ligada, sem abrir o software da
+      Siemens e sem mexer no programa da máquina.</p>
+    <div class="grade">
+      <div class="card"><div class="ico">🔍</div><h3>O sensor atuou?</h3><p>Veja qualquer entrada digital (I0.0, I1.3…) ao vivo. Passe a mão no sensor, aperte a botoeira, feche o fim de curso e confira se o sinal chegou ao CLP.</p></div>
+      <div class="card"><div class="ico">⚡</div><h3>A saída foi ligada?</h3><p>Leia as saídas (Q). Se o CLP ligou a saída e o motor ou a válvula não respondeu, o defeito está no campo: contator, relé, fusível ou cabo.</p></div>
+      <div class="card"><div class="ico">〰️</div><h3>Falta de sinal e mau contato</h3><p>O gráfico do bit mostra cada liga e desliga. Sinal que «pisca» sem motivo aponta cabo partido, conector frouxo ou sensor desalinhado.</p></div>
+      <div class="card"><div class="ico">⏱️</div><h3>Falha intermitente</h3><p>Deixe gravando durante o turno e veja no histórico a hora exata em que o sinal caiu: aquele defeito que nunca aparece quando o técnico está olhando.</p></div>
+      <div class="card"><div class="ico">📱</div><h3>Celular no pé da máquina</h3><p>O app Android lê entradas, saídas, memórias e DBs pelo Wi-Fi da fábrica. Teste o sensor com uma mão e veja o sinal na outra, sem notebook.</p></div>
+      <div class="card"><div class="ico">🧰</div><h3>Sem o software da Siemens</h3><p>Não precisa do TIA Portal, do STEP 7 nem do projeto do CLP. Basta o IP e o endereço que está no esquema elétrico.</p></div>
+    </div>
+    <p class="nota">Também lê sensores analógicos (temperatura, pressão, corrente, nível), memórias (M) e DBs do programa, como passos de sequência e bits de falha, e mostra quando a comunicação com o CLP cai. Só lê: não substitui o TIA Portal para alterar o programa e não comanda nada na máquina.</p>
+  </div>
+</section>
+
+<section id="windows">
   <div class="wrap">
     <h2>InduView para Windows</h2>
     <p class="lead">Instale, informe o IP do CLP e os endereços das variáveis
@@ -199,7 +219,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap dupla">
     <div class="paginas">
       <a href="relatorio-exemplo.pdf" class="moldura pag1"><img src="img/pc_relatorio.jpg" width="900" height="1272" alt="Página 1: indicadores e resumo de cada variável" loading="lazy"></a>
@@ -223,7 +243,7 @@
   </div>
 </section>
 
-<section class="alt" id="android">
+<section id="android">
   <div class="wrap">
     <h2>InduView no celular (Android)</h2>
     <p class="lead">Acompanhe as variáveis da máquina pelo celular, na rede da
@@ -277,7 +297,7 @@
   </div>
 </section>
 
-<section id="precos">
+<section class="alt" id="precos">
   <div class="wrap">
     <h2>Preços simples, sem mensalidade</h2>
     <p class="lead">Licença por computador, paga uma vez. Teste o Pro completo por
@@ -330,7 +350,7 @@
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap">
     <h2>Como funciona</h2>
     <p class="lead">Do download ao Pro ativado, em poucos minutos.</p>
@@ -343,11 +363,12 @@
   </div>
 </section>
 
-<section id="duvidas">
+<section class="alt" id="duvidas">
   <div class="wrap">
     <h2>Dúvidas frequentes</h2>
     <p class="lead"></p>
     <details><summary>Quais CLPs funcionam?</summary><p>Siemens S7-300, S7-400, S7-1200 e S7-1500, pela rede Ethernet (protocolo S7). No S7-1200/1500, habilite o acesso PUT/GET e use DBs sem acesso otimizado.</p></details>
+    <details><summary>Dá para usar para achar defeito na máquina?</summary><p>Sim. Cadastre o endereço da entrada, da saída, da memória ou do DB que está no esquema e veja o estado ao vivo, no computador ou no celular. Com o histórico gravando, dá para descobrir a hora exata de uma falha intermitente. Tudo sem o software da Siemens e sem alterar o programa do CLP.</p></details>
     <details><summary>O InduView pode atrapalhar a máquina?</summary><p>Não. Ele só lê os dados: não escreve no CLP, não força bits e não altera o programa.</p></details>
     <details><summary>Precisa de internet?</summary><p>Não. Basta o computador estar na mesma rede do CLP. A internet só é usada, se houver, para avisar de versões novas. Sem ela, a atualização é feita por pendrive.</p></details>
     <details><summary>O Windows mostrou «O Windows protegeu o computador». E agora?</summary><p>É o aviso padrão para programas novos. Clique em «Mais informações» e depois em «Executar assim mesmo». As atualizações do InduView têm assinatura digital própria.</p></details>
@@ -356,7 +377,7 @@
   </div>
 </section>
 
-<section class="alt contato" id="contato">
+<section class="contato" id="contato">
   <div class="wrap">
     <h2>Fale com a gente</h2>
     <p class="lead" style="margin:0 auto 26px">Compra, orçamento de implantação, acesso ao app ou suporte.</p>
