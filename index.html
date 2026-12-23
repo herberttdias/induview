@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InduView: monitoramento de CLPs Siemens S7 no Windows e no celular</title>
-<meta name="description" content="Veja as variáveis das suas máquinas em tempo real, com gráficos, alarmes, histórico e relatório PDF de 24 h. Na manutenção, leia sensores, entradas e saídas do CLP sem o software da Siemens. Para CLPs Siemens S7, do Windows 7 ao 11 e no Android. Somente leitura.">
+<title>InduView: monitoramento de CLPs Siemens S7 e Allen-Bradley</title>
+<meta name="description" content="Veja as variáveis das suas máquinas em tempo real, com gráficos, alarmes, histórico e relatório PDF de 24 h. Na manutenção, leia sensores, entradas e saídas do CLP sem o software do fabricante. Para Siemens S7 e Allen-Bradley, do Windows 7 ao 11. App Android para Siemens S7. Somente leitura.">
 <link rel="icon" href="img/marca.png">
-<meta property="og:title" content="InduView: monitoramento de CLPs Siemens S7">
-<meta property="og:description" content="Tempo real, alarmes, histórico, relatórios e diagnóstico de falhas. Windows e Android. Somente leitura.">
+<meta property="og:title" content="InduView: monitoramento de CLPs Siemens S7 e Allen-Bradley">
+<meta property="og:description" content="Tempo real, alarmes, histórico, relatórios e diagnóstico de falhas. Windows (e Android, para Siemens S7). Somente leitura.">
 <meta property="og:image" content="https://herberttdias.github.io/induview/img/pc_principal.png">
 <style>
   :root{
@@ -138,6 +138,7 @@
     <a class="logo" href="#"><img src="img/marca.png" alt=""><span>Indu<b>View</b></span></a>
     <nav>
       <a href="#manutencao">Manutenção</a>
+      <a href="#allen-bradley">Allen-Bradley</a>
       <a href="#windows">Windows</a>
       <a href="#android">Android</a>
       <a href="#precos">Preços</a>
@@ -151,10 +152,11 @@
   <div class="wrap">
     <span class="selo">● Somente leitura: nunca escreve no CLP</span>
     <h1>Suas máquinas <em>em tempo real</em>,<br>sem SCADA caro e sem complicação</h1>
-    <p class="sub">O InduView lê os CLPs Siemens S7 e mostra temperatura, pressão,
+    <p class="sub">O InduView lê CLPs Siemens S7 e Allen-Bradley e mostra temperatura, pressão,
       rotação e estados em gráficos ao vivo, com alarmes, histórico e relatório
       PDF de 24 h. Na manutenção, mostra na hora se o sensor atuou e se a saída
-      foi ligada. No computador da fábrica e no celular.</p>
+      foi ligada. No computador da fábrica e, nos CLPs Siemens S7,
+      também no celular.</p>
     <div class="acoes">
       <a class="btn btn-p" href="https://github.com/herberttdias/induview/releases/latest/download/InduView-Setup.exe">⬇ Baixar para Windows <small>14 dias de Pro grátis</small></a>
       <a class="btn btn-s" href="#android">📱 App Android</a>
@@ -188,25 +190,49 @@
   <div class="wrap">
     <h2>Também é ferramenta de manutenção</h2>
     <p class="lead">Não é só relatório. Veja na hora se um sensor está atuando,
-      se a entrada chega ao CLP ou se a saída foi ligada, sem abrir o software da
-      Siemens e sem mexer no programa da máquina.</p>
+      se a entrada chega ao CLP ou se a saída foi ligada, sem abrir o software do
+      fabricante e sem mexer no programa da máquina.</p>
     <div class="grade">
       <div class="card"><div class="ico">🔍</div><h3>O sensor atuou?</h3><p>Veja qualquer entrada digital (I0.0, I1.3…) ao vivo. Passe a mão no sensor, aperte a botoeira, feche o fim de curso e confira se o sinal chegou ao CLP.</p></div>
       <div class="card"><div class="ico">⚡</div><h3>A saída foi ligada?</h3><p>Leia as saídas (Q). Se o CLP ligou a saída e o motor ou a válvula não respondeu, o defeito está no campo: contator, relé, fusível ou cabo.</p></div>
       <div class="card"><div class="ico">〰️</div><h3>Falta de sinal e mau contato</h3><p>O gráfico do bit mostra cada liga e desliga. Sinal que «pisca» sem motivo aponta cabo partido, conector frouxo ou sensor desalinhado.</p></div>
       <div class="card"><div class="ico">⏱️</div><h3>Falha intermitente</h3><p>Deixe gravando durante o turno e veja no histórico a hora exata em que o sinal caiu: aquele defeito que nunca aparece quando o técnico está olhando.</p></div>
-      <div class="card"><div class="ico">📱</div><h3>Celular no pé da máquina</h3><p>O app Android lê entradas, saídas, memórias e DBs pelo Wi-Fi da fábrica. Teste o sensor com uma mão e veja o sinal na outra, sem notebook.</p></div>
-      <div class="card"><div class="ico">🧰</div><h3>Sem o software da Siemens</h3><p>Não precisa do TIA Portal, do STEP 7 nem do projeto do CLP. Basta o IP e o endereço que está no esquema elétrico.</p></div>
+      <div class="card"><div class="ico">📱</div><h3>Celular no pé da máquina</h3><p>Nos CLPs Siemens S7, o app Android lê entradas, saídas, memórias e DBs pelo Wi-Fi da fábrica. Teste o sensor com uma mão e veja o sinal na outra, sem notebook.</p></div>
+      <div class="card"><div class="ico">🧰</div><h3>Sem o software do fabricante</h3><p>Não precisa do TIA Portal, do STEP 7, do Studio 5000, do RSLogix nem do projeto do CLP. Basta o IP e o endereço ou o nome da variável.</p></div>
     </div>
-    <p class="nota">Também lê sensores analógicos (temperatura, pressão, corrente, nível), memórias (M) e DBs do programa, como passos de sequência e bits de falha, e mostra quando a comunicação com o CLP cai. Só lê: não substitui o TIA Portal para alterar o programa e não comanda nada na máquina.</p>
+    <p class="nota">Também lê sensores analógicos (temperatura, pressão, corrente, nível), memórias (M) e DBs do programa, como passos de sequência e bits de falha, e mostra quando a comunicação com o CLP cai. Só lê: não substitui o software do fabricante para alterar o programa e não comanda nada na máquina.</p>
+  </div>
+</section>
+
+<section id="allen-bradley">
+  <div class="wrap">
+    <h2>Agora também lê Allen-Bradley</h2>
+    <p class="lead">ControlLogix e CompactLogix pela rede Ethernet, na versão 1.7.0
+      para Windows. Informe o IP e o slot da CPU: o programa busca as tags no próprio
+      CLP e você só marca as que quer ver.</p>
+    <div class="dupla">
+      <video class="print" style="margin:0" src="img/pc_allenbradley.mp4" poster="img/pc_allenbradley.jpg" width="1200" height="700"
+             autoplay muted loop playsinline preload="metadata"
+             aria-label="Busca de tags em um CLP Allen-Bradley e as variáveis escolhidas nos gráficos ao vivo"></video>
+      <ul class="check">
+        <li>Busca de tags com filtro por nome</li>
+        <li>Entradas e saídas dos cartões, inclusive analógicas</li>
+        <li>Dados dentro de estruturas e vetores</li>
+        <li>Sem Studio 5000, sem RSLogix e sem o projeto do CLP</li>
+        <li>Siemens e Allen-Bradley na mesma tela, até 8 CLPs</li>
+        <li>Somente leitura, como sempre</li>
+      </ul>
+    </div>
+    <p class="nota">Telas reais do programa, com dados simulados.</p>
   </div>
 </section>
 
 <section id="windows">
   <div class="wrap">
     <h2>InduView para Windows</h2>
-    <p class="lead">Instale, informe o IP do CLP e os endereços das variáveis
-      (DB, M, I, Q) e pronto: compatível com S7-300, S7-400, S7-1200 e S7-1500.</p>
+    <p class="lead">Instale, escolha o protocolo, informe o IP e os endereços das
+      variáveis e pronto: compatível com Siemens S7 e Allen-Bradley.
+      <a href="#duvidas">Veja os modelos</a>.</p>
     <div class="galeria">
       <figure><img src="img/pc_claro.png" width="1280" height="780" alt="Tela principal no tema claro" loading="lazy"><figcaption>Tema claro ou escuro, como a sala de controle preferir.</figcaption></figure>
       <figure><img src="img/pc_historico.png" width="980" height="560" alt="Consulta ao histórico com gráficos" loading="lazy"><figcaption>Histórico: escolha o período e as variáveis.</figcaption></figure>
@@ -215,6 +241,13 @@
         <img src="img/pc_mini.png" alt="Mini widget flutuante" loading="lazy" style="width:260px;border:0">
         <figcaption style="text-align:center">Mini widget: as variáveis principais sempre à vista, por cima de outros programas.</figcaption>
       </figure>
+    </div>
+    <div id="manual" style="margin-top:34px">
+      <h3>Manual do usuário (PDF)</h3>
+      <p class="lead" style="margin-bottom:16px">Instalação, passo a passo de conexão com o CLP, alarmes, relatórios e solução de problemas, com imagens.</p>
+      <a class="btn btn-s" href="manual/InduView-Manual-pt.pdf">📘 Português</a>
+      <a class="btn btn-s" href="manual/InduView-Manual-en.pdf">📘 English</a>
+      <a class="btn btn-s" href="manual/InduView-Manual-es.pdf">📘 Español</a>
     </div>
   </div>
 </section>
@@ -246,7 +279,7 @@
 <section id="android">
   <div class="wrap">
     <h2>InduView no celular (Android)</h2>
-    <p class="lead">Acompanhe as variáveis da máquina pelo celular, na rede da
+    <p class="lead">Acompanhe as variáveis dos CLPs Siemens S7 pelo celular, na rede da
       fábrica. Também somente leitura. Vem com tutorial animado na primeira vez.</p>
     <div class="dupla" style="grid-template-columns:minmax(0,420px) 1fr;margin-bottom:34px">
       <video class="video-app" src="img/demo_app.mp4" poster="img/demo_app.jpg" width="540" height="714"
@@ -367,8 +400,8 @@
   <div class="wrap">
     <h2>Dúvidas frequentes</h2>
     <p class="lead"></p>
-    <details><summary>Quais CLPs funcionam?</summary><p>Siemens S7-300, S7-400, S7-1200 e S7-1500, pela rede Ethernet (protocolo S7). No S7-1200/1500, habilite o acesso PUT/GET e use DBs sem acesso otimizado.</p></details>
-    <details><summary>Dá para usar para achar defeito na máquina?</summary><p>Sim. Cadastre o endereço da entrada, da saída, da memória ou do DB que está no esquema e veja o estado ao vivo, no computador ou no celular. Com o histórico gravando, dá para descobrir a hora exata de uma falha intermitente. Tudo sem o software da Siemens e sem alterar o programa do CLP.</p></details>
+    <details><summary>Quais CLPs funcionam?</summary><p>No Windows, pela rede Ethernet:<br>• <b>Siemens S7-300, S7-400, S7-1200 e S7-1500</b>. No S7-1200/1500: PUT/GET liberado e DB sem acesso otimizado.<br>• <b>Allen-Bradley ControlLogix e CompactLogix</b>. A busca lista as tags do CLP, inclusive cartões, estruturas e vetores.<br>O app Android lê somente Siemens S7.<br>Não achou o seu? <a href="#contato">Fale com a gente</a>.</p></details>
+    <details><summary>Dá para usar para achar defeito na máquina?</summary><p>Sim. Cadastre o endereço ou o nome da variável e veja o estado ao vivo, no computador ou, nos CLPs Siemens S7, também no celular. Com o histórico gravando, dá para descobrir a hora exata de uma falha intermitente. Tudo sem o software do fabricante e sem alterar o programa do CLP.</p></details>
     <details><summary>O InduView pode atrapalhar a máquina?</summary><p>Não. Ele só lê os dados: não escreve no CLP, não força bits e não altera o programa.</p></details>
     <details><summary>Precisa de internet?</summary><p>Não. Basta o computador estar na mesma rede do CLP. A internet só é usada, se houver, para avisar de versões novas. Sem ela, a atualização é feita por pendrive.</p></details>
     <details><summary>O Windows mostrou «O Windows protegeu o computador». E agora?</summary><p>É o aviso padrão para programas novos. Clique em «Mais informações» e depois em «Executar assim mesmo». As atualizações do InduView têm assinatura digital própria.</p></details>
@@ -390,7 +423,7 @@
 </section>
 
 <footer>
-  <div class="wrap">InduView © 2026 · Desenvolvido por Herbert Dias · <a href="https://wa.me/5511980791810?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20InduView%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener">WhatsApp (11) 98079-1810</a> · <a href="mailto:herberttdias@yahoo.com?subject=InduView%20%E2%80%94%20contato%20pelo%20site">herberttdias@yahoo.com</a> · Siemens e S7 são marcas da Siemens AG; o InduView não é afiliado à Siemens.</div>
+  <div class="wrap">© 2026 Herbert Dias / Hedtech. Todos os direitos reservados. O programa, as telas, as animações, os textos e o manual do InduView são protegidos pelas Leis nº 9.609/1998 e nº 9.610/1998. É proibido copiar, alterar ou redistribuir sem autorização por escrito.<br><a href="https://wa.me/5511980791810?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20InduView%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener">WhatsApp (11) 98079-1810</a> · <a href="mailto:herberttdias@yahoo.com?subject=InduView%20%E2%80%94%20contato%20pelo%20site">herberttdias@yahoo.com</a> · Siemens e S7 são marcas da Siemens AG; Allen-Bradley e os nomes dos seus CLPs são marcas da Rockwell Automation; o InduView não é afiliado a nenhum desses fabricantes.</div>
 </footer>
 
 </body>

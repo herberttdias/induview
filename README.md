@@ -1,13 +1,14 @@
 # InduView
 
-**Monitoramento de CLPs Siemens S7 no Windows e no celular, sem complicação.**
+**Monitoramento de CLPs Siemens S7 e Allen-Bradley, sem complicação.**
 
 👉 **Conheça: https://herberttdias.github.io/induview/**
 
 ![InduView](img/pc_principal.png)
 
 - Gráficos ao vivo, alarmes, histórico, Excel e relatório PDF de 24 h com a sua marca
-- S7-300, S7-400, S7-1200 e S7-1500 · Windows 7 ao 11 · Android
+- Siemens S7-300, S7-400, S7-1200 e S7-1500; Allen-Bradley ControlLogix e CompactLogix
+- Windows 7 ao 11 · App Android para Siemens S7
 - **Somente leitura**: nunca escreve no CLP
 
 ### Baixar
