@@ -31,7 +31,8 @@
   .logo img{width:32px;height:32px;border-radius:8px}
   .logo b{color:var(--destaque)}
   nav{margin-left:auto;display:flex;gap:22px;font-size:15px}
-  nav a{color:var(--texto2)} nav a:hover{color:var(--texto)}
+  nav a{color:var(--texto2);white-space:nowrap} nav a:hover{color:var(--texto)}
+  @media(max-width:1080px){nav{gap:14px;font-size:14px}}
   @media(max-width:760px){nav{display:none}}
 
   /* botões */
@@ -129,6 +130,12 @@
   .contato{text-align:center}
   footer{border-top:1px solid var(--borda);padding:28px 0;color:var(--texto2);font-size:14px;text-align:center}
   .nota{font-size:13px;color:var(--texto2);margin-top:10px}
+  .shorts{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin:6px 0 26px}
+  .shorts a{display:block;color:var(--texto);text-decoration:none}
+  .shorts img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--borda);transition:transform .15s}
+  .shorts a:hover img{transform:translateY(-3px)}
+  .shorts span{display:block;font-size:14px;margin-top:8px;line-height:1.35}
+  @media(max-width:820px){.shorts{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -142,6 +149,7 @@
       <a href="#allen-bradley">Allen-Bradley</a>
       <a href="#windows">Windows</a>
       <a href="#android">Android</a>
+      <a href="#videos">Vídeos</a>
       <a href="#precos">Preços</a>
       <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
@@ -358,6 +366,26 @@
   </div>
 </section>
 
+<section id="videos">
+  <div class="wrap">
+    <h2>Veja funcionando</h2>
+    <p class="lead">Vídeos curtos no nosso canal do YouTube, com as telas reais do programa e dados simulados.</p>
+    <div class="shorts">
+      <a href="https://www.youtube.com/shorts/FSJ-mei1d5Y" target="_blank" rel="noopener"><img src="img/yt_FSJ-mei1d5Y.jpg" alt="" loading="lazy" width="360" height="640"><span>Monitorar CLP Siemens ao vivo, sem SCADA caro</span></a>
+      <a href="https://www.youtube.com/shorts/PV93nPqkQmk" target="_blank" rel="noopener"><img src="img/yt_PV93nPqkQmk.jpg" alt="" loading="lazy" width="360" height="640"><span>Alarme do CLP no celular: Telegram, e-mail ou Teams</span></a>
+      <a href="https://www.youtube.com/shorts/0wm1YljnkO4" target="_blank" rel="noopener"><img src="img/yt_0wm1YljnkO4.jpg" alt="" loading="lazy" width="360" height="640"><span>Ler CLP Allen-Bradley sem Studio 5000</span></a>
+      <a href="https://www.youtube.com/shorts/D7pUUKahnhA" target="_blank" rel="noopener"><img src="img/yt_D7pUUKahnhA.jpg" alt="" loading="lazy" width="360" height="640"><span>Siemens e Allen-Bradley no mesmo programa</span></a>
+      <a href="https://www.youtube.com/shorts/XnJCPo9MiuM" target="_blank" rel="noopener"><img src="img/yt_XnJCPo9MiuM.jpg" alt="" loading="lazy" width="360" height="640"><span>CLP Siemens no celular: testar sensor sem notebook</span></a>
+      <a href="https://www.youtube.com/shorts/R8J63s-jtRU" target="_blank" rel="noopener"><img src="img/yt_R8J63s-jtRU.jpg" alt="" loading="lazy" width="360" height="640"><span>Relatório diário do CLP em PDF, em 1 clique</span></a>
+      <a href="https://www.youtube.com/shorts/1SVtf9-78M4" target="_blank" rel="noopener"><img src="img/yt_1SVtf9-78M4.jpg" alt="" loading="lazy" width="360" height="640"><span>Ler CLP Siemens sem TIA Portal</span></a>
+      <a href="https://www.youtube.com/shorts/p2I2g7awK7o" target="_blank" rel="noopener"><img src="img/yt_p2I2g7awK7o.jpg" alt="" loading="lazy" width="360" height="640"><span>Tema claro, escuro e mini widget</span></a>
+    </div>
+    <div class="acoes">
+      <a class="btn btn-p" href="https://www.youtube.com/@induview" target="_blank" rel="noopener">▶ Canal InduView no YouTube <small>@induview</small></a>
+    </div>
+  </div>
+</section>
+
 <section class="alt" id="precos">
   <div class="wrap">
     <h2>Preços simples, sem mensalidade</h2>
@@ -445,13 +473,14 @@
     <div class="acoes">
       <a class="btn btn-p" href="https://wa.me/5511980791810?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20InduView%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener">💬 WhatsApp <small>(11) 98079-1810</small></a>
       <a class="btn btn-s" href="mailto:herberttdias@yahoo.com?subject=InduView%20%E2%80%94%20contato%20pelo%20site">✉️ E-mail <small>herberttdias@yahoo.com</small></a>
+      <a class="btn btn-s" href="https://www.youtube.com/@induview" target="_blank" rel="noopener">▶ YouTube</a>
       <a class="btn btn-s" href="https://www.linkedin.com/in/herbert-dias-1891b7102" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">© 2026 Herbert Dias / Hedtech. Todos os direitos reservados. O programa, as telas, as animações, os textos e o manual do InduView são protegidos pelas Leis nº 9.609/1998 e nº 9.610/1998. É proibido copiar, alterar ou redistribuir sem autorização por escrito.<br><a href="https://wa.me/5511980791810?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20InduView%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener">WhatsApp (11) 98079-1810</a> · <a href="mailto:herberttdias@yahoo.com?subject=InduView%20%E2%80%94%20contato%20pelo%20site">herberttdias@yahoo.com</a> · Siemens e S7 são marcas da Siemens AG; Allen-Bradley e os nomes dos seus CLPs são marcas da Rockwell Automation; o InduView não é afiliado a nenhum desses fabricantes.</div>
+  <div class="wrap">© 2026 Herbert Dias / Hedtech. Todos os direitos reservados. O programa, as telas, as animações, os textos e o manual do InduView são protegidos pelas Leis nº 9.609/1998 e nº 9.610/1998. É proibido copiar, alterar ou redistribuir sem autorização por escrito.<br><a href="https://wa.me/5511980791810?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20InduView%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener">WhatsApp (11) 98079-1810</a> · <a href="mailto:herberttdias@yahoo.com?subject=InduView%20%E2%80%94%20contato%20pelo%20site">herberttdias@yahoo.com</a> · <a href="https://www.youtube.com/@induview" target="_blank" rel="noopener">YouTube @induview</a> · Siemens e S7 são marcas da Siemens AG; Allen-Bradley e os nomes dos seus CLPs são marcas da Rockwell Automation; o InduView não é afiliado a nenhum desses fabricantes.</div>
 </footer>
 
 </body>
